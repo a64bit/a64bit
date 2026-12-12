@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1.5 -2 27 27" role="img">
+  <title>ONNX Runtime</title>
+  <style>@media (prefers-color-scheme: light){[fill="#83a598"]{fill:#458588}}</style>
+  <path transform="rotate(0 12 12)" fill="#83a598" fill-rule="evenodd" d="M12 12V0l6.2 6.2ZM13 2.4v3.4h3.4ZM13 6.9v2.7L15.7 6.9Z"/>
+  <path transform="rotate(72 12 12)" fill="#83a598" fill-rule="evenodd" d="M12 12V0l6.2 6.2ZM13 2.4v3.4h3.4ZM13 6.9v2.7L15.7 6.9Z"/>
+  <path transform="rotate(144 12 12)" fill="#83a598" fill-rule="evenodd" d="M12 12V0l6.2 6.2ZM13 2.4v3.4h3.4ZM13 6.9v2.7L15.7 6.9Z"/>
+  <path transform="rotate(216 12 12)" fill="#83a598" fill-rule="evenodd" d="M12 12V0l6.2 6.2ZM13 2.4v3.4h3.4ZM13 6.9v2.7L15.7 6.9Z"/>
+  <path transform="rotate(288 12 12)" fill="#83a598" fill-rule="evenodd" d="M12 12V0l6.2 6.2ZM13 2.4v3.4h3.4ZM13 6.9v2.7L15.7 6.9Z"/>
+</svg>

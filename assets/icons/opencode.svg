@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -2 28 28" role="img">
+  <title>OpenCode</title>
+  <style>@media (prefers-color-scheme: light){[fill="#ebdbb2"]{fill:#504945}[fill="#a89984"]{fill:#665c54}}</style>
+  <path fill="#a89984" d="M7 9.6h10v9.6H7z"/>
+  <path fill="#ebdbb2" fill-rule="evenodd" d="M22 24H2V0h20zM17 4.8H7v14.4h10z"/>
+</svg>

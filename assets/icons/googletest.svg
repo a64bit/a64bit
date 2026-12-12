@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -2 28 28" role="img">
+  <title>GoogleTest</title>
+  <g fill="none" stroke-width="4">
+    <path stroke="#fb4934" d="M4 6A10 10 0 0 1 19 5"/>
+    <path stroke="#fabd2f" d="M4 6A10 10 0 0 0 4 18"/>
+    <path stroke="#8ec07c" d="M4 18A10 10 0 0 0 18 20"/>
+    <path stroke="#458588" d="M18 20A10 10 0 0 0 22 12"/>
+    <path stroke="#98971a" stroke-width="2.8" d="m7 11 4 4L22 4"/>
+  </g>
+</svg>

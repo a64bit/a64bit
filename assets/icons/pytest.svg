@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 90 90" role="img">
+  <title>pytest</title>
+  <style>@media (prefers-color-scheme: light){[fill="#fb4934"]{fill:#cc241d}[fill="#fe8019"]{fill:#d65d0e}[fill="#b8bb26"]{fill:#79740e}[fill="#83a598"]{fill:#458588}[fill="#a89984"]{fill:#665c54}}</style>
+  <path d="M31.512 30.398h61.304a3.006 3.006 0 010 6.012H31.512a3.007 3.007 0 01-3.004-3.004 3.008 3.008 0 013.004-3.008zm0 0" fill="#a89984"/>
+  <path d="M32.047 24.32H44.37v2.844H32.047zm0 0" fill="#83a598"/>
+  <path d="M48.168 24.32h12.324v2.844H48.168zm0 0" fill="#b8bb26"/>
+  <path d="M64.07 24.32h12.328v2.844H64.07zm0 0" fill="#fe8019"/>
+  <path d="M79.91 24.32h12.324v2.844H79.91zm0 15.22h12.324v20.835H79.91zm0 0" fill="#fb4934"/>
+  <path d="M64.07 39.54h12.352v33.847H64.07zm0 0" fill="#fe8019"/>
+  <path d="M48.168 39.54h12.324v50.698H48.168zm0 0" fill="#b8bb26"/>
+  <path d="M32.047 39.54H44.37v61.792H32.047zm0 0" fill="#83a598"/>
+</svg>

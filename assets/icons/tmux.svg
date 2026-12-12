@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-15 -15 158 158" role="img">
+  <title>tmux</title>
+  <style>@media (prefers-color-scheme: light){[fill="#b8bb26"]{fill:#79740e}[fill="#8ec07c"]{fill:#427b58}}</style>
+  <g fill-rule="evenodd">
+    <path fill="#b8bb26" d="M0 12Q0 0 12 0H116Q128 0 128 12V108H67V59H128V53H67V0H61V108H0Z"/>
+    <path fill="#8ec07c" d="M0 114H128V116Q128 128 116 128H12Q0 128 0 116Z"/>
+  </g>
+</svg>

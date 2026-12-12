@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-10 -10 148 148" role="img">
+  <title>Neovim</title>
+  <style>@media (prefers-color-scheme: light){[fill="#b8bb26"]{fill:#79740e}[fill="#83a598"]{fill:#458588}}</style>
+  <path fill="#83a598" d="M.426 33.703 33.383.426v154.722L.426 122.258Zm0 0" transform="translate(10.95 -.352) scale(.82614)" />
+  <path fill="#689d6a" d="M127.773 34 94.406.426l.676 154.722L128 122.254Zm0 0" transform="translate(10.95 -.352) scale(.82614)" />
+  <path fill="#b8bb26" d="m33.379.637 85.691 130.75-23.98 23.976L9.355 24.903Zm0 0" transform="translate(10.95 -.352) scale(.82614)" />
+</svg>
