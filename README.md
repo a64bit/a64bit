@@ -26,7 +26,8 @@
   <a href="https://isocpp.org/"><img src="assets/icons/cpp.svg" width="40" alt="C++" title="C++"></a>&nbsp;
   <a href="https://cmake.org/"><img src="assets/icons/cmake.svg" width="40" alt="CMake" title="CMake"></a>&nbsp;
   <a href="https://conan.io/"><img src="assets/icons/conan.svg" width="40" alt="Conan" title="Conan"></a>&nbsp;
-  <a href="https://google.github.io/googletest/"><img src="assets/icons/googletest.svg" width="40" alt="GoogleTest" title="GoogleTest"></a>
+  <a href="https://google.github.io/googletest/"><img src="assets/icons/googletest.svg" width="40" alt="GoogleTest" title="GoogleTest"></a>&nbsp;
+  <a href="https://www.qt.io/"><img src="assets/icons/qt.svg" width="40" alt="Qt" title="Qt"></a>
 </p>
 
 <p align="center">
@@ -47,6 +48,7 @@
   <a href="https://www.ros.org/"><img src="assets/icons/ros.svg" width="40" alt="ROS" title="ROS"></a>&nbsp;
   <a href="https://huggingface.co/docs/lerobot/"><img src="assets/icons/lerobot.svg" width="40" alt="LeRobot" title="LeRobot"></a>&nbsp;
   <a href="https://pointclouds.org/"><img src="assets/icons/pcl.svg" width="40" alt="Point Cloud Library" title="Point Cloud Library (PCL)"></a>&nbsp;
+  <a href="https://www.opengl.org/"><img src="assets/icons/opengl.svg" width="40" alt="OpenGL" title="OpenGL"></a>&nbsp;
   <a href="https://gstreamer.freedesktop.org/"><img src="assets/icons/gstreamer.svg" width="40" alt="GStreamer" title="GStreamer"></a>
 </p>
 
