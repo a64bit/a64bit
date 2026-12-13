@@ -1,3 +1,9 @@
+<h1 align="center">Hi, I'm Abdelrahman Abubakr 👋</h1>
+
+<h3 align="center">Machine Learning · Computer Vision · Robotics</h3>
+
+<p align="center">Building efficient machine learning algorithms for real-world applications.</p>
+
 <!-- Edit a64bit/__init__.py, then run: uv run scripts/generate_header.py -->
 
 <img src="assets/header.svg" width="100%" alt="Hi, I'm Abdelrahman Abubakr.">
